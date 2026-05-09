@@ -1,0 +1,16 @@
+==================================================
+PAIRWISE CORRELATION COEFFICIENTS
+==================================================
+
+(Only quantitative features are included.)
+
+  BPM vs ENERGY: 0.2585
+  BPM vs DANCEABILITY: -0.1079
+  ENERGY vs DANCEABILITY: 0.0988
+
+Full correlation matrix:
+
+                   bpm    energy  danceability
+bpm           1.000000  0.258474     -0.107902
+energy        0.258474  1.000000      0.098838
+danceability -0.107902  0.098838      1.000000

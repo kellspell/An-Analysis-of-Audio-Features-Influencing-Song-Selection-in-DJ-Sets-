@@ -1,0 +1,32 @@
+==================================================
+SUMMARY STATISTICS
+==================================================
+
+--- Quantitative Features (min / max / median) ---
+
+  BPM:
+    Min:    60.0000
+    Max:    200.0000
+    Median: 124.9800
+
+  ENERGY:
+    Min:    0.0014
+    Max:    1.0000
+    Median: 0.7790
+
+  DANCEABILITY:
+    Min:    0.0601
+    Max:    0.9830
+    Median: 0.6470
+
+--- Qualitative Features ---
+
+  KEY:
+    Number of categories:  24
+    Most frequent:         C# Major (1213 occurrences)
+    Least frequent:        D# Major (192 occurrences)
+
+  ARTIST_NAME:
+    Number of categories:  6528
+    Most frequent:         Glee Cast (139 occurrences)
+    Least frequent:        Apparat;Soap&Skin (1 occurrences)
